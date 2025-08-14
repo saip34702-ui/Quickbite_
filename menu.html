@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuickBite - Menu</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .card:hover {
+      transform: translateY(-5px);
+      transition: transform 0.3s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .card-title {
+      font-weight: bold;
+    }
+    .price {
+      color: #dc3545;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+    <div class="container">
+      <a class="navbar-brand" href="#">QuickBite</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="../index/index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="../pages/menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="../pages/login.html">Login</a></li>
+                     <li class="nav-item"><a class="nav-link" href="../pages/signup.html">signup</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="../pages/contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="bg-light py-5 text-center">
+    <div class="container">
+      <h1 class="fw-bold text-danger">Explore Our Delicious Menu</h1>
+      <p class="lead">Fresh, fast, and flavorful — straight to your door.</p>
+    </div>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="container py-4">
+
+    <!-- Search Box -->
+    <div class="row mb-4">
+      <div class="col-md-6 mx-auto">
+        <input type="text" id="menuSearch" class="form-control" placeholder="Search menu items...">
+      </div>
+    </div>
+
+    <!-- Menu Cards -->
+    <div class="row g-4" id="menuItems">
+
+      <!-- Pizza 1 -->
+      <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/PepperoniPizza.jfif" class="card-img-top" alt="Pepperoni Pizza">
+          <div class="card-body">
+            <h5 class="card-title">Pepperoni Pizza</h5>
+            <p class="card-text">Classic pepperoni with mozzarella and tomato sauce.</p>
+            <p class="price"> ₹130</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza 2 -->
+      <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/VeggieSupreme.png" class="card-img-top" alt="Veggie Pizza">
+          <div class="card-body">
+            <h5 class="card-title">Veggie Supreme</h5>
+            <p class="card-text">Bell peppers, olives, onions, and mushrooms.</p>
+            <p class="price"> ₹150</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza 3 -->
+      <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/MargheritaPizza.jfif" class="card-img-top" alt="Margherita Pizza">
+          <div class="card-body">
+            <h5 class="card-title">Margherita Pizza</h5>
+            <p class="card-text">Fresh basil, tomato sauce, and mozzarella cheese.</p>
+            <p class="price"> ₹199</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Burger 1 -->
+      <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/Cheeseburger.jfif" class="card-img-top" alt="Cheeseburger">
+          <div class="card-body">
+            <h5 class="card-title">Cheeseburger</h5>
+            <p class="card-text">Beef patty, cheddar cheese, lettuce, tomato, and pickles.</p>
+            <p class="price"> ₹89</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Burger 2 -->
+      <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/GrilledChickenBurger.jfif" class="card-img-top" alt="Chicken Burger">
+          <div class="card-body">
+            <h5 class="card-title">Grilled Chicken Burger</h5>
+            <p class="card-text">Juicy grilled chicken with mayo and fresh greens.</p>
+            <p class="price"> ₹99</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Dessert 1 -->
+      <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/ChocolateCake.jfif" class="card-img-top" alt="Chocolate Cake">
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Cake</h5>
+            <p class="card-text">Rich chocolate cake with fudge frosting.</p>
+            <p class="price"> ₹499</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Dessert 2 -->
+      <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/ice.jfif" class="card-img-top" alt="Ice Cream">
+          <div class="card-body">
+            <h5 class="card-title">Vanilla Ice Cream</h5>
+            <p class="card-text">Creamy vanilla served with chocolate sauce.</p>
+            <p class="price"> ₹60</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+   </div>
+        </div>
+      </div>
+  <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/cofee.jfif" class="card-img-top" alt="Ice Cream">
+          <div class="card-body">
+            <h5 class="card-title">Cold Coffee</h5>
+            <p class="card-text">Creamy Coffee served with chocolate sauce.</p>
+            <p class="price"> ₹49</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+   </div>
+        </div>
+      </div>
+  <div class="col-lg-4 col-md-6 menu-card">
+        <div class="card">
+          <img src="../assets/images/biryani.jfif" class="card-img-top h-50" alt="Ice Cream">
+          <div class="card-body">
+            <h5 class="card-title">Biryani</h5>
+            <p class="card-text">Delicious and fresh Biryani.</p>
+            <p class="price"> ₹199</p>
+            <!-- Order Link -->
+<!-- Place Order Button -->
+<div class="text-center my-5">
+  <a href="order.html" class="btn btn-success btn-lg">🛒 Place Order</a>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    &copy; 2025 QuickBite. All rights reserved.
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Search Script -->
+  <script>
+    document.getElementById('menuSearch').addEventListener('input', function () {
+      const query = this.value.toLowerCase();
+      const items = document.querySelectorAll('.menu-card');
+
+      items.forEach(card => {
+        const title = card.querySelector('.card-title').textContent.toLowerCase();
+        const description = card.querySelector('.card-text').textContent.toLowerCase();
+
+        if (title.includes(query) || description.includes(query)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
